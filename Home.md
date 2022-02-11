@@ -12,3 +12,10 @@
 ![image](https://user-images.githubusercontent.com/89389707/153552961-0934c076-943a-47c7-b980-08202499c6af.png)
 ### Case
 ![image](https://user-images.githubusercontent.com/89389707/153553537-39b91b77-7984-49e1-b4ad-4192ce3496ad.png)
+### wireframe
+![image](https://user-images.githubusercontent.com/89389707/153554627-dd125235-8577-4b5a-a329-e558cecc704f.png)
+### WIKI 
+![image](https://user-images.githubusercontent.com/89389707/153554923-a85983cb-4531-4ccc-b148-d73dfb50f670.png)
+
+
+
